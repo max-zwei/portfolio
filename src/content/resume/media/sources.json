@@ -1,0 +1,103 @@
+{
+  "source": "logo.dev MCP",
+  "assets": [
+    {
+      "name": "2zero",
+      "domain": "2zero.earth",
+      "file": "2zero.jpg",
+      "source": "logo.dev",
+      "bytes": 9728
+    },
+    {
+      "name": "abb",
+      "domain": "abb.com",
+      "file": "abb.jpg",
+      "source": "logo.dev",
+      "bytes": 12789
+    },
+    {
+      "name": "bbwo-1892",
+      "domain": "1892.de",
+      "file": "bbwo-1892.jpg",
+      "source": "logo.dev",
+      "bytes": 12606
+    },
+    {
+      "name": "bigrep",
+      "domain": "bigrep.com",
+      "file": "bigrep.jpg",
+      "source": "logo.dev",
+      "bytes": 5694
+    },
+    {
+      "name": "buchhaltungsbutler",
+      "domain": "buchhaltungsbutler.de",
+      "file": "buchhaltungsbutler.jpg",
+      "source": "logo.dev",
+      "bytes": 3860
+    },
+    {
+      "name": "cariad",
+      "domain": "cariad.technology",
+      "file": "cariad.jpg",
+      "source": "logo.dev",
+      "bytes": 3806
+    },
+    {
+      "name": "code-university",
+      "domain": "code.berlin",
+      "file": "code-university.jpg",
+      "source": "logo.dev",
+      "bytes": 5303
+    },
+    {
+      "name": "daa-technikum",
+      "domain": "daa-technikum.de",
+      "file": "daa-technikum.jpg",
+      "source": "logo.dev",
+      "bytes": 7206
+    },
+    {
+      "name": "dgq",
+      "domain": "dgq.de",
+      "file": "dgq.jpg",
+      "source": "logo.dev",
+      "bytes": 11340
+    },
+    {
+      "name": "ias",
+      "domain": "ias-gruppe.de",
+      "file": "ias.jpg",
+      "source": "logo.dev",
+      "bytes": 12906
+    },
+    {
+      "name": "klax",
+      "domain": "klax.de",
+      "file": "klax.jpg",
+      "source": "logo.dev",
+      "bytes": 6970
+    },
+    {
+      "name": "tu-berlin",
+      "domain": "tu.berlin",
+      "file": "tu-berlin.jpg",
+      "source": "logo.dev",
+      "bytes": 9497
+    },
+    {
+      "name": "tuev-nord",
+      "domain": "tuev-nord.de",
+      "file": "tuev-nord.jpg",
+      "source": "logo.dev",
+      "bytes": 10722
+    },
+    {
+      "name": "unu",
+      "domain": "unumotors.com",
+      "file": "unu.jpg",
+      "source": "logo.dev",
+      "bytes": 10572
+    }
+  ]
+}
